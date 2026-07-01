@@ -1,6 +1,6 @@
 {
-  "name": "react-countup",
-  "version": "6.5.3",
+  "name": "reactjs-countup",
+  "version": "0.0.1",
   "description": "A React component wrapper around CountUp.js",
   "author": "Glenn Reyes <glenn@glennreyes.com> (https://twitter.com/glnnrys)",
   "keywords": [
@@ -18,9 +18,18 @@
     "url": "https://github.com/glennreyes/react-countup/issues"
   },
   "homepage": "https://react-countup.now.sh",
-  "main": "build",
+  "main": "build/index.js",
+  "module": "build/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./build/index.mjs",
+      "require": "./build/index.js",
+      "types": "./build/index.d.ts"
+    }
+  },
   "files": [
     "build/index.js",
+    "build/index.mjs",
     "build/index.d.ts"
   ],
   "typings": "build/index.d.ts",
@@ -37,7 +46,7 @@
     "countup.js": "^2.8.0"
   },
   "devDependencies": {
-    "@babel/core": "7.23.9",
+    "@babel/core": "^7.29.7",
     "@babel/preset-env": "7.24.0",
     "@babel/preset-react": "7.23.3",
     "@babel/preset-typescript": "^7.23.2",
@@ -59,7 +68,7 @@
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-test-renderer": "18.2.0",
-    "rollup": "4.9.6",
+    "rollup": "^4.62.2",
     "typescript": "^5.2.2"
   }
 }
