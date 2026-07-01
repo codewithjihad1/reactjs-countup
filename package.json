@@ -1,6 +1,6 @@
 {
   "name": "reactjs-countup",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "A React component wrapper around CountUp.js",
   "author": "Glenn Reyes <glenn@glennreyes.com> (https://twitter.com/glnnrys)",
   "keywords": [
@@ -13,7 +13,10 @@
     "animation"
   ],
   "license": "MIT",
-  "repository": "glennreyes/react-countup",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glennreyes/react-countup.git"
+  },
   "bugs": {
     "url": "https://github.com/glennreyes/react-countup/issues"
   },

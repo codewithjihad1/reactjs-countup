@@ -1,3 +1,6 @@
-export { default } from './CountUp';
-export type { CountUpProps } from './CountUp';
-export { default as useCountUp } from './useCountUp';
+import CountUp, { CountUpProps } from './CountUp';
+import useCountUp from './useCountUp';
+
+export type { CountUpProps };
+export { useCountUp };
+export default CountUp;
